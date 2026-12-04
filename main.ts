@@ -14,7 +14,7 @@ const pageImage = join(repoFolder, "entry-v2.PNG");
 const outputFolder = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 
 if (!existsSync(pageImage)) {
-  throw new Error("entry-20261204.png.PNG is missing beside main.ts");
+  throw new Error("entry-v2.PNG is missing beside main.ts");
 }
 
 mkdirSync(outputFolder, { recursive: true });
