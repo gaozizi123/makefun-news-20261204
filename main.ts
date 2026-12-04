@@ -10,7 +10,7 @@ import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const repoFolder = dirname(fileURLToPath(import.meta.url));
-const pageImage = join(repoFolder, "entry-20261204.png.PNG");
+const pageImage = join(repoFolder, "entry-v2.PNG");
 const outputFolder = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 
 if (!existsSync(pageImage)) {
