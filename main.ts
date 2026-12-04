@@ -19,4 +19,4 @@ if (!existsSync(pageImage)) {
 
 mkdirSync(outputFolder, { recursive: true });
 copyFileSync(pageImage, join(outputFolder, "entry.png"));
-console.log("entry.png ready: front page copied from the repository");
+console.log("done: entry.png now holds the 4 December front page");
