@@ -10,11 +10,11 @@ import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const repoFolder = dirname(fileURLToPath(import.meta.url));
-const pageImage = join(repoFolder, "entry-v3.PNG");
+const pageImage = join(repoFolder, "entry-v4.PNG");
 const outputFolder = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 
 if (!existsSync(pageImage)) {
-  throw new Error("entry-v3.PNG is missing beside main.ts");
+  throw new Error("entry-v4.PNG is missing beside main.ts");
 }
 
 mkdirSync(outputFolder, { recursive: true });
